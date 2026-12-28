@@ -30,51 +30,56 @@ https://is.gd/peacetv_sefat.m3u8
 
 
 #EXTINF:-1 tvg-id="3" tvg-name="CCTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/DBC_News_logo.png ",Dbc News
-https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/dbcnews.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://www.bashundharagroup.com/assets/upload/wallpaper/wallpaper_1525683191.png",News 24
-https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/news24local.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://yt3.googleusercontent.com/JO8MicN497ze8WVXcu-wmA2WAMqhO8UIQhslV3VhiRu1kaQU3r9nOB4IVkmUt0ALC23DVSSp=s900-c-k-c0x00ffffff-no-rj", independent-tv
-https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Independent_Television_Logo.svg/960px-Independent_Television_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail", independent-tv
+https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRubRlwVHST19_tWx74xOkwxT4fc-TqnOi8i-MX8i5aKsAdnNpZrncrW09l&s=10",asian-tv  
-https://tvsen6.aynaott.com/pKb5kxftjhdfhxdfh/index.m3u8
+https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3GFLd3i-9-BkljGW35o_fwJ-M-mIK26qsdezJS0nziqFRcDfT7FmrBj7p&s=10",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://cdn.ekattorbd.com/contents/cache/images/1200x630x1/uploads/media/2023/08/13/default-f5a63c8327b98eafee564f28c3a9ebdb.png=CAU",Ekattor Tv
-https://tvsen6.aynaott.com/EWDrV5Qskaeryhajhjhjh/index.m3u8
-|
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgj3KOZP8mzVz8twP-eng0dFXTXbGxzenXADIkCCXTIA&s=10",Ekattor Tv
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ekattor.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://images.seeklogo.com/logo-png/53/2/somoy-tv-logo-png_seeklogo-536972.png ",Somoy tv
-https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
+https://tvsen6.aynaott.com/4XcqdofghBNGSfbf/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
  
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4i-0JDfJc1s47xpYWYGwoSajUnzLUKRyiC5DH8oEhTw&s=10 ",Channel 24
-https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8
+https://tvsen6.aynaott.com/ebbynsyhdbxc/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkKpp91zfTj9iHqZjc51K9xStUehDh_UC3FP8wLUHSSqJUdbQLfO8Qc9Q&s=10",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAks547t/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://cdn.jagonews24.com/media/common/logo.png",JagoNews24 TV
- 
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2"tvg-logo="http://www.jagobd.com/wp-content/uploads/2015/12/satvs.jpg?x91288",SATV
-https://tvsen6.aynaott.com/rELXJLYUFGULIKBHBkdu/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy1UtdO05lgTH3ryKNXmN2YBvhYG5WgwGGrEGjXBiDed3iftX0BKKk2Op&s=10",DESH TV
-https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7YHGwnGC2lTwm-z5rArD2LAikHCQ-RdQFnw&usqp=CAU",Time television
@@ -101,23 +106,23 @@ https://cdn-apse1-prod.tsv2.amagi.tv/linear/samsungin-republictv-samsungindia/pl
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQQvh2VVOAzCwWcwDmuMeQHEAtD_6KEd_VMOsGUKqfSQ&s=10 ",Al Jazeera
-https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 #EXTINF:-1 tvg-id="3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlXSWcXN4-hq0XgSczg3n7OSgAlLYCSXzw3Q&usqp=CAU",BBC News
-
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv10/b=1604032/main.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://seeklogo.com/images/B/btv-bangladesh-television-logo-FFB6C4E6F0-seeklogo.com.png",BTV
-https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8|103.175.242.10:8080/btv/index.m3u8
+https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8|103.175.242.10:8080/btv/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYa58_0kZZHeEsPfhPUCHCyoiRws7CIOgJO7JPjuy0yg&s=10",Masranga tv
-https://mtv.sunplex.live/MAASRANGA/index.m3u8|mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8
+https://mtv.sunplex.live/MAASRANGA/index.m3u8|mtv.sunplex.live/MAASRANGA/tracks-v1a1/mono.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWMMu67spIQXvI3B0NRkQsuTQDS2R-LATYhQ&usqp=CAU",Deepto TV  
@@ -130,29 +135,31 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 http://103.211.103.86:8080/2914775/67cd4f22bd4a2.8209194/415771?token=aXydfbX.fcdfy.y.cXXUa.ydcdUzcHUd.X.y.BD.m3u8.9f217150ea308908eaa0c33547fb884773289e55749ea16c9e06ace84bc45359
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv4Flub3EkzssGAn02DbddUSLk20MuQx-GsIYMqDABNWzzji-t7ma8jU3_&s=10",Gazi TV HD
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK9FaKDT7i7teJWAdmK7smeiz5CP8qecW4_w&s",Nagorik Tv
-
+https://dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCILPJz4nifE9TujQorT1Qqe0cNtL6B-80GPprVcM-04SrUnjqj-s72wU&s=10",Jamuna tv
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjusdrjhadjhdh/index.m3u8
+https://tvsen6.aynaott.com/KGdZEdA7qzsd/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThFvDYe3XVqLCsdNRaTzvfI8VO6FKxhIQfKw&s",ATN Bangla
-https://tvsen5.aynaott.com/xftyxmxymnmyumytu/index.m3u8
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc0YjOOgzw6CN9U2fqPXe8k9dIjc7nDe7_jNf0Zn-mmAPtxDD1_8y_h3E&s=10",Channel i 
-https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAd/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhuHJR0tzeTyoc6XnWJgNddJWkmt5y0spfHw&s",Ekushey tv 
@@ -162,28 +169,28 @@ https://ekusheyserver.com/etvlivesn.m3u8|210.4.72.204/hls-live/livepkgr/_definst
 
 
 
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5gWAVR1rGn3K2O6T0_4hfjjKpa3_K4QJZSkWJ8yUDVA&s=10”, Boishakhi tv
-https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb_n9R8rjYXeJeO909IiqmBecTZ03v_XxoENHFMfYX6A&s=10”, Boishakhi tv
+https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d4/Sony_Aath_new.png",Sony Aath 
-https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/64/Sony_Aath_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Sony Aath 
+https://live20.bozztv.com/giatvplayout7/giatv-209611/index.m3u8|27.124.71.27/Sony_Aath/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIFRuCBPxx7QXeNjuMWGVs_3PEm9y-JmJVLg0L8Tym4fVlOKG6B_a3bB8-&s=10",Star Jalsha 
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
-
-#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2c43nvIyHgQzAWaGNYdyF6ogHTLHj5LnHmw&usqp=CAU",Zee Bangla 
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8
+#EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/Zee_bangla.png/revision/latest?cb=20210509180125",Zee Bangla 
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors%20Bangla.png",Colors Bangla
-https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8
+https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
@@ -196,7 +203,7 @@ https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://i.imgur.com/H3UGkci.png",Cartoon Network
-https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
@@ -204,26 +211,27 @@ https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="3ef6eb8b-32f9-4775-85a6-2ccc4b15d658" tvg-name="TRT World" tvg-logo="https://s3.aynaott.com/storage/f63d4aad95532175f7f44be439f74111",TRT World
-https://tv-trtworld.medya.trt.com.tr/master.m3u8
+https://tv-trtworld.medya.trt.com.tr/master.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6zYsa8lbBUCz9ItWcXWjjdiSuogAsZA0wWg&usqp=CAU",Wild Earth
-https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6cIrsbeGfVkNSkrEzZKJCeKbszSfmwpJQA&usqp=CAU",Love Nature 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://cloudtv.akamaized.net/anyott/images/CMS_BD/0fe77088-37eb-4a06-b2e3-f62bf2e7103c_180x180_BBCEarth.jpg",BBC EARTH
-https://d3u3pfhhvuad9k.cloudfront.net/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
+https://d3u3pfhhvuad9k.cloudfront.net/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
+
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlWZAoytKczm7M66edLwZ5V9OdH8eY2PavCQ&usqp=CAU",ANIMAL PLANET 
-https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/AnimalPlanetHD.m3u8
+https://vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/live/158-3M/chunks.m3u8?nimblesessionid=|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/AnimalPlanetHD.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://logodownload.org/wp-content/uploads/2017/04/discovery-channel-logo-1-1.png",Discovery HD  
-https://edge-1.m-fixer.net:8092/stream/ais/discovery/master.m3u8|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/DiscoveryHD.m3u8
+https://edge-1.m-fixer.net:8092/stream/ais/discovery/master.m3u8|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/DiscoveryHD.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
@@ -234,16 +242,16 @@ https://edge-1.m-fixer.net:8092/stream/ais/discovery/master.m3u8|github.com/amaz
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIg82RCbVcMOUWw4m0eSwd7aW5r2BN4E9pgA&usqp=CAU",Discovery Science 
-http://45.185.11.126:8000/play/a077/index.m3u8|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/DiscoveryScience.m3u8
+http://45.185.11.126:8000/play/a077/index.m3u8|github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/DiscoveryScience.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2O3S6G0HXUCthb5RKGlAH8AQc0BrQthCX9A&usqp=CAU",History Channel 
-https://github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/HistoryTV18HD.m3u8
+https://github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/HistoryTV18HD.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/CGTN_Documentary_logo.png",CGTN Documentary
-https://english-livebkali.cgtn.com/live/encgtn.m3u8
+https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8?utm_source=chatgpt.com|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgEP8ha4KiYg4UxTHVNhF5geKUkFkwXhcGsQ&usqp=CAU", Viasat Nature
 
@@ -259,14 +267,14 @@ https://english-livebkali.cgtn.com/live/encgtn.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1200px-TLC_Logo.svg.png",TLC 
-https://github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/TLCHD.m3u8
+https://github.com/amazeyourself/adaptive-streams/raw/refs/heads/main/streams/in/MaxDigitalTV/TLCHD.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4f/Txphd_logo_2015.png",TravelXP 
-https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8?
+https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSGLQW9WuuEdBPu0Vpnvf05X00wkx83IE8fnl6qAhgJHDihDQUEYZnU9s&s=10",Red-Bull-TV 
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
  
 #EXTINF:-1 tvg-id="5" tvg-name="Sony Sports 1" tvg-logo="https://dtat2ks7dludr.cloudfront.net/spnsportsindia/channel_logos/SONY_SportsTen1_HD.png", Sony Sports 1   
 
@@ -275,16 +283,13 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThJeIJ7nGU2y9uCXWzA0ndZSf0wnDcW2buD1nOOOj1_r4C4KxSs85c9xCh&s=10",T sports HD 
-http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts
+http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/130714.ts|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUc9JqU4yWFBQfCiPDk8Q5b74nT-oGe3AAoQ&usqp=CAU",Star Sports 1 
-https://starsportshindiii.pages.dev/index.m3u8
+https://starsportshindiii.pages.dev/index.m3u8|dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
 
 #EXTINF:-1 tvg-id="2" tvg-name="CCTV2" tvg-logo="https://imgur.com/5otfnBt.png",Star Sports 2 
-|
-https://is.gd/nosignel_sefat.ts
+https://dsisefat.github.io/dewan-tv-hls/output/master.m3u8
 
-#EXT-X-STREAM-INF:BANDWIDTH=1400000,RESOLUTION=854x480
-#https://dsisefat.github.io/dsi/nosig_1.ts
