@@ -2,7 +2,7 @@
 #EXT-X-VERSION:3
 
 #EXT-X-STREAM-INF:BANDWIDTH=2000000,NAME="PRIMARY"
-https://tvsen6.aynaott.com/pF66TxfnunGS/index.m3u8
+https://tvsen6.aynaott.com/pF66TkzxfnunGS/index.m3u8
 
 #EXT-X-STREAM-INF:BANDWIDTH=1500000,NAME="BACKUP"
 https://dsisefat.github.io/dewan-tv-hls/output/master.m3u8
